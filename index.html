@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+
+<link rel="stylesheet" href="style.css">
+
+<div class="app">
+
+    <div class="phone-speaker"></div>
+
+    <header class="app-header">
+
+        <h1 id="firstText">To-Do-Liste</h1>
+
+        <h2 id="secondtext">
+            Plane deinen Tag. Mach das Beste daraus.
+        </h2>
+
+        <p id="thirdText">
+            Verwandle deine Pläne in Fortschritt - Schritt für Schritt.
+        </p>
+
+    </header>
+
+    <main>
+
+      <div class="filters" role="group" aria-label="Aufgaben filtern">
+        <button type="button" class="filter-btn active" data-filter="all">Alle</button>
+        <button type="button" class="filter-btn" data-filter="active">Offen</button>
+        <button type="button" class="filter-btn" data-filter="completed">Erledigt</button>
+      </div>
+
+
+        <h4 id="fourthText">
+            Was steht heute an?
+        </h4>
+
+        <div class="input-row">
+            <input
+                id="input"
+                type="text"
+                placeholder="Neu Aufgabe eingeben..."
+
+            >
+             
+            <button id="firstBtn">Hinzufügen</button>
+
+
+        </div>
+
+        <div class="buttons-container">
+
+            <button id="secondBtn">
+                Alle Aufgaben löschen
+             </button>
+              <select id="priorityInput">
+                <option value="low">Niedrig</option>
+                <option value="medium">Mittel</option>
+                <option value="high">Hoch</option>
+            </select>
+
+
+        </div>
+
+        <ul id="list"></ul>
+
+    </main>
+
+
+    <footer class="app-footer">
+        <div class="stats-bar"> 
+        <span id="statsText"> 0 / 0 erledigt - 0 Offen</span>
+        <button type="button" id="clearBtn">Erledigte löschen</button>
+        </div>
+
+        <h5 id="sixthText">
+            Kleine Schritte. Großer Fortschritt.
+        </h5>
+
+    </footer>
+
+</div>
+
+<script src="script.js"></script>
