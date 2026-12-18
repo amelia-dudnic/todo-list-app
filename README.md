@@ -3,6 +3,7 @@
 Eine interaktive Aufgabenliste mit Prioritätsstufen, Statusfiltern, Aufgabenstatistik und lokaler Datenspeicherung im Browser (localStorage). Entwickelt im Rahmen meines Orientierungsjahres zur Vorbereitung auf eine Ausbildung als Fachinformatikerin für Anwendungsentwicklung.
 
 **Live-Demo:** https://amelia-dudnic.github.io/todo-list-app/
+
 ---
 ## Funktionen
 
@@ -18,6 +19,7 @@ Eine interaktive Aufgabenliste mit Prioritätsstufen, Statusfiltern, Aufgabensta
 * **HTML5** – Semantische Struktur der Oberfläche
 * **CSS3** – Responsive Gestaltung, Farbpalette, Typografie und Layout
 * **JavaScript (ES6+)** – DOM-Manipulation, Event-Handling, Filterlogik und `localStorage`-Anbindung
+  
   ---
 ## Projektstruktur
 
